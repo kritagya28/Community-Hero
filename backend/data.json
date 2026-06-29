@@ -1,0 +1,416 @@
+{
+  "issues": [
+    {
+      "id": "1",
+      "title": "Broken Streetlight #402",
+      "category": "Street Light Out",
+      "priority": "High",
+      "status": "Resolved",
+      "description": "AI Analysis: Critical illumination failure detected on 4th Ave. The structural integrity of the light post appears compromised, leaning approximately 15 degrees towards the sidewalk. Possible electrical hazard after the recent storm.",
+      "address": "425 Oakwood Dr, North Sector",
+      "latitude": 47.618,
+      "longitude": -122.345,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCMRfcVqFiwp24vZxi7DMpwwOo9w-8WxV1fAjlwx88U-KhgQFhNIHi2ou8_C6qmLfc9Vm-hXbIDyIyVzAX6VVsZ3RuodronEqqr5gwgMj6Zy86JVPUydZzqRctyUxc8y5PoaB1D4WewbwgLtgO_QO_lSsTp1mNhyrz9FIjUhqSQd3veh-4ZMO2GmJU_vCdYsSJHyuwFm7-bxJUCSOR4RD5W6FSFvj8P_8IbyzQNk_BwfhpAbT5Lbtr9W-0EPhPtTw1fTj_A8KUvA3K4",
+      "verifications": 16,
+      "reportedAt": "2026-06-27T13:11:32.536Z",
+      "reportedBy": "Marcus J.",
+      "tags": [
+        "Hazardous",
+        "Urgent"
+      ],
+      "timeline": [
+        {
+          "title": "Reported Today",
+          "desc": "Submitted by Marcus J. at 4:22 PM",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Confirmed by 16 Users",
+          "desc": "Neighbors have upvoted this as a verified safety hazard.",
+          "type": "confirm",
+          "active": true
+        },
+        {
+          "title": "Status: Resolved",
+          "desc": "Resolved on 28/6/2026",
+          "type": "status",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Severe Pothole on Maple Drive",
+      "category": "Pothole",
+      "priority": "Medium",
+      "status": "Resolved",
+      "description": "Large pothole forming in the center lane. Several cars had to swerve to avoid it this morning.",
+      "address": "Maple Drive, near Central Park",
+      "latitude": 47.612,
+      "longitude": -122.35,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAhDIweSC4eGNH_o3g4piHc-LZqnL_zp-6mOKdSqdSwJW17uGmSLZ2nvu5N46bAxJvbmsoemlxlDn4JBtp889lsAvc26_jjIK-oomNE-ulVDigGoKit1aafbu6jg88kCppgL3ha9Llfw-EWeDpXnEl2OQg5NNc3tsAjwTQH-L83eyQ9AxYOQe3EKnLq7B3QSivI1nEV1QbE9s3HfvYmYTV2qR95bge-ZeV5NquTMqKvL88aZjnV-290mxRprq9ndBkor_zgQ74N30HI",
+      "verifications": 30,
+      "reportedAt": "2026-06-27T10:11:32.537Z",
+      "reportedBy": "Sarah L.",
+      "tags": [
+        "Hazardous",
+        "Traffic Blocking"
+      ],
+      "timeline": [
+        {
+          "title": "Reported Yesterday",
+          "desc": "Submitted by Sarah L.",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Confirmed by 30 Users",
+          "desc": "Community upvoted for faster resolution.",
+          "type": "confirm",
+          "active": true
+        },
+        {
+          "title": "Status: Resolved",
+          "desc": "Resolved on 28/6/2026",
+          "type": "status",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Graffiti Removal - Community Center Wall",
+      "category": "Graffiti",
+      "priority": "Low",
+      "status": "Resolved",
+      "description": "Vandalism on the north wall of the community center. Requires clean-up.",
+      "address": "102 Community Center Lane",
+      "latitude": 47.608,
+      "longitude": -122.338,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAQw3nX3hijx1r-VqHii0yiS3OjLDezx0n8w5BaWGJepnan-b_2soAdyofXJP3GUSr8SedjDXev7bLkBP4ciOTVwqP1uuxMqw1k7UWTOpPVaagwuiqS5yLy_HdPU-uzUkYPmd4PAmg-_BiucTtYYY1-BkHN8ubRvyOmMjkrDG6mLVZa3L410sTtdMgUPAlqggSKrSivlJw8TqKUrFskCvE-3zOFHRhs09n-ra9o5JYqTWOKao0QYtS2C1jM_uxpdS-uLMS1lsV6vkWA",
+      "verifications": 17,
+      "reportedAt": "2026-06-26T15:11:32.537Z",
+      "reportedBy": "Devon K.",
+      "tags": [],
+      "timeline": [
+        {
+          "title": "Reported",
+          "desc": "Submitted by Devon K.",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Confirmed by 17 Users",
+          "desc": "Community validated issue.",
+          "type": "confirm",
+          "active": true
+        },
+        {
+          "title": "Status: Resolved",
+          "desc": "Fixed 8h after report by community painting crew.",
+          "type": "status",
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Water Leak reported at 123 Civic Ave",
+      "category": "Water Leak",
+      "priority": "High",
+      "status": "Unresolved",
+      "description": "A serious water leakage near crosswalk",
+      "address": "123 Civic Ave",
+      "latitude": 47.615,
+      "longitude": -122.341,
+      "imageUrl": "http://localhost:5001/uploads/issue-1782573379845-413101285.jpg",
+      "verifications": 1,
+      "reportedAt": "2026-06-27T15:16:19.860Z",
+      "reportedBy": "Alex Rivera",
+      "tags": [
+        "Hazardous",
+        "Urgent"
+      ],
+      "timeline": [
+        {
+          "title": "Reported Today",
+          "desc": "Submitted by Alex Rivera",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Confirmed by 1 User",
+          "desc": "Needs upvotes from other community members to be confirmed.",
+          "type": "confirm",
+          "active": true
+        },
+        {
+          "title": "Status: Unresolved",
+          "desc": "Awaiting dispatch from Municipal Works.",
+          "type": "status",
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Pothole reported at 123 Civic Ave",
+      "category": "Pothole",
+      "priority": "High",
+      "status": "Unresolved",
+      "description": "Simulated analysis of uploaded file: issue-1782579962472-456847952.png. High-contrast detection identifies cracked pavement details matching a pothole.",
+      "address": "123 Civic Ave",
+      "latitude": 47.615,
+      "longitude": -122.341,
+      "imageUrl": "http://localhost:5001/uploads/issue-1782580092692-1042762.png",
+      "verifications": 1,
+      "reportedAt": "2026-06-27T17:08:12.696Z",
+      "reportedBy": "Alex Rivera",
+      "tags": [
+        "Hazardous"
+      ],
+      "timeline": [
+        {
+          "title": "Reported Today",
+          "desc": "Submitted by Alex Rivera",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Confirmed by 1 User",
+          "desc": "Needs upvotes from other community members to be confirmed.",
+          "type": "confirm",
+          "active": true
+        },
+        {
+          "title": "Status: Unresolved",
+          "desc": "Awaiting dispatch from Municipal Works.",
+          "type": "status",
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Pothole reported at 123 Civic Ave",
+      "category": "Pothole",
+      "priority": "High",
+      "status": "Unresolved",
+      "description": "Simulated analysis of uploaded file: issue-1782581826062-322525877.png. High-contrast detection identifies cracked pavement details matching a pothole.",
+      "address": "123 Civic Ave",
+      "latitude": 47.615,
+      "longitude": -122.341,
+      "imageUrl": "http://localhost:5001/uploads/issue-1782581870451-491158388.png",
+      "verifications": 0,
+      "reportedAt": "2026-06-27T17:37:50.456Z",
+      "reportedBy": "Alex Rivera",
+      "tags": [
+        "Hazardous"
+      ],
+      "timeline": [
+        {
+          "title": "Reported Today",
+          "desc": "Submitted by Alex Rivera",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Awaiting Verification",
+          "desc": "Needs upvotes from other community members to be confirmed.",
+          "type": "confirm",
+          "active": false
+        },
+        {
+          "title": "Status: Unresolved",
+          "desc": "Awaiting dispatch from Municipal Works.",
+          "type": "status",
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Sidewalk Damage reported at Pahariya",
+      "category": "Sidewalk Damage",
+      "priority": "Medium",
+      "status": "In Progress",
+      "description": "User reported sidewalk damage issue.",
+      "address": "Pahariya",
+      "latitude": 25.360023000000005,
+      "longitude": 83.003853,
+      "imageUrl": "http://localhost:5000/uploads/issue-1782670169830-211791413.png",
+      "verifications": 1,
+      "reportedAt": "2026-06-28T18:09:29.882Z",
+      "reportedBy": "ksharma11_be23",
+      "tags": [],
+      "timeline": [
+        {
+          "title": "Reported Today",
+          "desc": "Submitted by ksharma11_be23",
+          "type": "submit",
+          "active": true
+        },
+        {
+          "title": "Confirmed by 1 User",
+          "desc": "Needs upvotes from other community members to be confirmed.",
+          "type": "confirm",
+          "active": true
+        },
+        {
+          "title": "Status: In Progress",
+          "desc": "Maintenance crew dispatched.",
+          "type": "status",
+          "active": true
+        }
+      ]
+    }
+  ],
+  "user": {
+    "id": "official_google_secure",
+    "name": "official_google_secure",
+    "email": "official_google_secure@communityhero.org",
+    "password": "google-oauth-passwordless-1782674516968",
+    "level": 1,
+    "xp": 0,
+    "totalXP": 1000,
+    "verifications": 0,
+    "totalReports": 0,
+    "avatar": "",
+    "role": "citizen"
+  },
+  "users": [
+    {
+      "id": "alex-rivera",
+      "name": "Alex Rivera",
+      "email": "alex.rivera@communityhero.org",
+      "level": 3,
+      "xp": 2950,
+      "totalXP": 3000,
+      "verifications": 50,
+      "totalReports": 18,
+      "avatar": "https://lh3.googleusercontent.com/aida-public/AB6AXuDr7bNoOHvwqCp_ynhjR3UFxGL773DZ0wOeSCJTLAq_a-qsG6Bt_RJuA_PLkTiXQtFdg-olOSBQK0BfKPa8mporDTjywOtIMIQIfPFhObK-Qj39lTs5ynLhBZGIhTZshHThK189kVkS8tc__8tEexSo3ctLU9FvDfDi6zCEjiQKrT-aVEYNupNhdb975WG3c47oC15Am8IgMowth72yKX4UjIPweEPAcLiYvEQfA5g3-u1ArnSgs-YhhzRiz7SSdA_Kbrz4Fht_AVjo"
+    },
+    {
+      "id": "ksharma11_be23",
+      "name": "ksharma11_be23",
+      "email": "ksharma11_be23@thapar.edu",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": ""
+    },
+    {
+      "id": "admin",
+      "name": "admin",
+      "email": "admin@communityhero.org",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "admin"
+    },
+    {
+      "id": "cityofficial",
+      "name": "cityofficial",
+      "email": "cityofficial@communityhero.org",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": ""
+    },
+    {
+      "id": "citizen",
+      "name": "citizen",
+      "email": "citizen@communityhero.org",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": ""
+    },
+    {
+      "id": "cityofficial2",
+      "name": "cityofficial2",
+      "email": "cityofficial2@communityhero.org",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "admin"
+    },
+    {
+      "id": "os2644962",
+      "name": "os2644962",
+      "email": "os2644962@gmail.com",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "admin"
+    },
+    {
+      "id": "cityofficial_secure",
+      "name": "cityofficial_secure",
+      "email": "cityofficial_secure@communityhero.org",
+      "password": "$2b$10$GMvSYdN6h9mXDQbddVfv6ekm6.w0uwPEXepx/8fwZ5YOpHrnGQCf6",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "admin"
+    },
+    {
+      "id": "omkar133656",
+      "name": "omkar133656",
+      "email": "omkar133656@gmail.com",
+      "password": "$2b$10$FkvCogfa4vXbRf.ra2Z8yOceSOKNotHk1zXgVARvJ5i8Iywm5tHBm",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "citizen"
+    },
+    {
+      "id": "jefrhgrhgefr13",
+      "name": "jefrhgrhgefr13",
+      "email": "jefrhgrhgefr13@gmail.com",
+      "password": "$2b$10$tlw/3U9lABKNcMqmDwQTu.KYmDSKQnjZ84ds66yNQpu4Ut.y9BCHG",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "admin"
+    },
+    {
+      "id": "official_google_secure",
+      "name": "official_google_secure",
+      "email": "official_google_secure@communityhero.org",
+      "password": "google-oauth-passwordless-1782674516968",
+      "level": 1,
+      "xp": 0,
+      "totalXP": 1000,
+      "verifications": 0,
+      "totalReports": 0,
+      "avatar": "",
+      "role": "citizen"
+    }
+  ]
+}
